@@ -1,0 +1,2 @@
+# **Audacity**
+Es una aplicación informática multiplataforma libre, utilizada para grabación y edición de audio, distribuida bajo la licencia GPL. En el proyecto es utilizada para generar tonos, rudio blanco y editar música para luego inyectar la señal generada mediante la placa de audio de la PC a la EDU-CIAA-NXP.
