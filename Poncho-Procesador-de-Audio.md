@@ -1,4 +1,4 @@
-El Poncho "Procesador de Audio" es un pcb diseñado para ser montado sobre la EDU-CIAA-NXP que le brinda a esta el hardware necesario para realizar la generación y adquisición de audio. A su vez, implementa protecciones para proteger a la EDU-CIAA-NXP del mal uso del procesador.
+El Poncho "Procesador de Audio" es una placa de circuito impreso diseñada para ser montada sobre la EDU-CIAA-NXP. Dicho pcb le brinda a la EDU-CIAA-NXP el hardware necesario para realizar la generación y adquisición de audio. A su vez, implementa protecciones para proteger a la EDU-CIAA-NXP del mal uso del procesador.
 
 Para la generación de audio el poncho posee un DAC PCM5100 para la generación de audio estéreo con un pin de Mute para poder controlar el encendido y apagado de la salida mediante un pin del lpc4337. Además, posee mapeado a la salida el DAC de salida de la EDU-CIAA-NXP para poder realizar desarrollo.
 
