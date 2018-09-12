@@ -6,4 +6,5 @@ Para el desarrollo del proyecto se utiliza la EDU-CIAA-NXP. La EDU-CIAA-NXP es u
 
 
 ![](http://www.proyecto-ciaa.com.ar/devwiki/lib/exe/fetch.php?cache=&media=desarrollo:edu-ciaa:edu-ciaa-nxp.png)
+ 
 
