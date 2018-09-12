@@ -2,3 +2,8 @@
 
 Para el desarrollo del proyecto se utiliza la placa EDU-CIAA-NXP. La misma utiliza el microcontrolador LPC4337.
 
+Para el desarrollo del proyecto se utiliza la EDU-CIAA-NXP. La EDU-CIAA-NXP es una placa de desarrollo para sistemas embebidos basada en el microcontrolador LPC4337. Esta placa fue desarrollada en el marco del proyecto CIAA con el propósito de proveer a estudiantes de una plataforma económica para el diseño de sistemas embebidos.
+
+
+![](http://www.proyecto-ciaa.com.ar/devwiki/lib/exe/fetch.php?cache=&media=desarrollo:edu-ciaa:edu-ciaa-nxp.png)
+
