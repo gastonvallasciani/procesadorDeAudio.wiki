@@ -4,8 +4,8 @@ Llamamos “Ponchos” a los módulos que se conectan sobre algún procesador de
 
 Estos módulos extienden la funcionalidad de alguna CIAA, EDU-CIAA, picoCIAA, etc., agregando el hardware necesario para distintas aplicaciones.
 
-
 ![](https://raw.githubusercontent.com/ciaa/Ponchos/master/doc/logo_poncho_hd.png)
+
 
 ## **Poncho Procesador de Audio**
 El Poncho "Procesador de Audio" es una placa de circuito impreso diseñada para ser montada sobre la EDU-CIAA-NXP. Dicho pcb le brinda a la EDU-CIAA-NXP el hardware necesario para realizar la generación y adquisición de audio. A su vez, implementa protecciones para proteger a la EDU-CIAA-NXP del mal uso del procesador.
