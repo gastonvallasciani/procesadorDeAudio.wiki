@@ -7,7 +7,7 @@ Para el desarrollo del proyecto se utiliza la EDU-CIAA-NXP. La EDU-CIAA-NXP es u
 
 ![](http://www.proyecto-ciaa.com.ar/devwiki/lib/exe/fetch.php?cache=&media=desarrollo:edu-ciaa:edu-ciaa-nxp.png)
 
-### **Poncho Procesador de Audio**
+## **Poncho Procesador de Audio**
 Para agregar el hardware necesario para el desarrollo del proyecto se desarrollo el Poncho Procesador de Audio. Haciendo
 [click aquí](https://github.com/gastonvallasciani/procesadorDeAudio/wiki/Poncho-Procesador-de-Audio) se accede a la solapa de la wiki que describe la placa desarrollada.
 
