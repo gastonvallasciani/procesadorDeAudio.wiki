@@ -16,3 +16,5 @@ Para la adquisición de audio el poncho posee accesibles los canales 1 y 2 del A
 
 Por último, se incluirán 3 leds para usar a modo de indicación de nivel de entrada.
 
+Haciendo [click aquí](https://github.com/gastonvallasciani/CESE-6Co2018_PCB) se accede al repositorio que contiene el poncho desarrollado.
+
