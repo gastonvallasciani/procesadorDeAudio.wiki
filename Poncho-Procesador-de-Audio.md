@@ -22,7 +22,7 @@ El poncho posee 3 leds de propósito general para generar indicaciones al operad
 
 A continuación se presenta una imagen del poncho montado sobre la EDU-CIAA NXP.
 
-![Poncho procesador de audio para EDU-CIAA NXP](https://drive.google.com/drive/folders/1KED4owrWe_qpSOkn-bTgKteu2Vx0XHTY)
+![](https://drive.google.com/drive/folders/1KED4owrWe_qpSOkn-bTgKteu2Vx0XHTY)
 
 Haciendo [click aquí](https://github.com/gastonvallasciani/CESE-6Co2018_PCB) se accede al repositorio que contiene el poncho desarrollado.
 
