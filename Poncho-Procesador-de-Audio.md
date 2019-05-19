@@ -24,5 +24,5 @@ A continuación se presentan links para acceder a la información del proyecto.
 
 [Repositorio: Poncho procesador de audio](https://github.com/gastonvallasciani/CESE-6Co2018_PCB) 
 
-[Fotos ](https://drive.google.com/drive/folders/1KED4owrWe_qpSOkn-bTgKteu2Vx0XHTY)
+[Fotos ](https://drive.google.com/open?id=1KED4owrWe_qpSOkn-bTgKteu2Vx0XHTY)
 
