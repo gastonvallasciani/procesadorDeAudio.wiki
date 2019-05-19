@@ -20,9 +20,8 @@ En los dos bloques la etapa mezcladora posee un control de volumen para ajustar 
 
 El poncho posee 3 leds de propósito general para generar indicaciones al operador del equipo.
 
-A continuación se presenta una imagen del poncho montado sobre la EDU-CIAA NXP.
+A continuación se presentan links para acceder y descargar si se lo desea la información del proyecto.
 
-![](https://drive.google.com/drive/folders/1KED4owrWe_qpSOkn-bTgKteu2Vx0XHTY)
-
-Haciendo [click aquí](https://github.com/gastonvallasciani/CESE-6Co2018_PCB) se accede al repositorio que contiene el poncho desarrollado.
+[Repositorio: Poncho procesador de audio](https://github.com/gastonvallasciani/CESE-6Co2018_PCB) 
+[Fotos ](https://drive.google.com/drive/folders/1KED4owrWe_qpSOkn-bTgKteu2Vx0XHTY)
 
