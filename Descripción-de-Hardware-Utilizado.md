@@ -7,7 +7,7 @@ Para el desarrollo del proyecto se utiliza la EDU-CIAA-NXP. La EDU-CIAA-NXP es u
 ![](http://www.proyecto-ciaa.com.ar/devwiki/lib/exe/fetch.php?cache=&media=desarrollo:edu-ciaa:edu-ciaa-nxp.png)
 
 ## **Display NEXTION**
-La interacción entre el operador y el procesador de audio se realiza mediante la interfaz humano máquina, mejor conocida como _human machine interface_
+La interacción entre el operador y el procesador de audio se realiza mediante la _human machine interface_ NEXTION.
 
 ## **Poncho Procesador de Audio**
 Para el desarrollo del proyecto resultó necesario la utilización de hardware adicional para ello se diseño y se fabricó el Poncho Procesador de Audio.
