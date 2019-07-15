@@ -15,8 +15,7 @@ Teniendo en cuenta el contenido frecuencial por encima de 15KHz tienen que ser a
 El procesamiento realizado se subdivide en los siguientes bloques de procesamiento.
 
 1. Filtro pasabajos de 15KHz.
-2. 
-[https://github.com/gastonvallasciani/procesadorDeAudio/wiki/Simetrizado-de-picos](Simetrizado de picos).
+2. [Simetrizado de picos](https://github.com/gastonvallasciani/procesadorDeAudio/wiki/Simetrizado-de-picos).
 3. Filtro pasabajos 4 KHz.
 4. Filtro Pasaaltos de 8KHZ.
 5. Filtro Pasabanda de 4 a 8 KHZ.
