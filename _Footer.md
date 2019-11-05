@@ -1,1 +1,1 @@
-**Especialización en sistemas embebidos, UBA**
+**Especialización en Sistemas Embebidos, UBA**
