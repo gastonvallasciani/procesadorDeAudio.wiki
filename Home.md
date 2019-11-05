@@ -1,4 +1,4 @@
-# **Procesador de Audio Digital para Radios FM y Radios Online**
+# **Procesador de Audio Digital para Radios FM**
 
 La Wiki será utilizada para describir aspectos técnicos y procedimientos utilizados durante el desarrollo del proyecto.
 
