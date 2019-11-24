@@ -2,11 +2,16 @@
 En esta solapa se mencionan algunas de las herramientas de software utilizadas durante el desarrollo del proyecto. 
 
 ## **Audacity**
-Es una aplicación informática multiplataforma libre, utilizada para grabación y edición de audio, distribuida bajo la licencia GPL. 
+Audacity es una herramienta de software de grabación y edición de audio, multiplataforma, de libre uso y de código abierto. Permite grabar y reproducir audio, y a su vez, permite exportar audio en formatos WAV, AIFF y MP3. Hoy en día es uno de los programas gratuitos de edición de audio más fiable y más avanzado para dicho fin. 
 
-Fue de gran utilidad para el desarrollo del proyecto ya que brindó una interfaz sencilla y práctica para generar tonos de audio de distintas amplitudes y frecuencias, mezclas entre tonos, ruido blanco y para la edición de música que se inyectó a la EDU-CIAA-NXP.
+Esta herramienta de software ofrece las posibilidades básicas de recortar, copiar y pegar segmentos de señales de audio, pero además, permite trabajar varias pistas a la vez, mezclarlas o aplicar diversos filtros y efectos sobre las señales. Estas características hacen que esta herramienta sea ideal para trabajar en el desarrollo, por ejemplo, para generar tonos puros y combinarlos. De esta forma, se eliminó la necesidad de un generador de audio durante el desarrollo.
 
 ## **MATLAB**
- Es una aplicación de cálculo numérico que ofrece un entorno de desarrollo integrado con el lenguaje de programación .m.
+MATLAB es una herramienta de software matemático que ofrece un entorno de desarrollo integrado con un lenguaje de programación propio, el lenguaje m. 
+ 
+Esta herramienta fue utilizada a lo largo del desarrollo del trabajo para realizar tareas de alto nivel. Con MATLAB, se caracterizaron  y  se  diseñaron  los  filtros  FIR  implementados  mediante  firmware.  A su vez, MATLAB fue utilizado para implementar tonos puros y para realizar el análisis de los resultados de los tests realizados sobre los módulos desarrollados. 
 
-En el proyecto fue utilizado principalmente para realizar cálculos y testeos de filtros FIR pasabajos, pasaaltos y pasabanda. Estos fueron implementados posteriormente en código C en la EDU-CIAA NXP.
+## **KiCad**
+KiCad es un paquete de software libre que se utiliza para la automatización de diseño electrónico. Permite el diseño de esquemáticos para circuitos electrónicos y facilita su conversión a PCB (\textit{Printed Circuit Board}, Placa de Circuito Impreso).
+
+Esta herramienta fue utilizada en el trabajo para llevar a cabo el diseño y la implementación del esquemático, el PCB y la documentación de fabricación del hardware desarrollado.
