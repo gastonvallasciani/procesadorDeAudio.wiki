@@ -1,4 +1,4 @@
-# **Adquisición de audio**
+# **Adquisición y generación de audio**
 ## **Digitalización de una señal de audio**
 El equipo desarrollado en este trabajo implementa distintos filtros y comprime señales de audio. La señal de audio es una señal sonora capturada por un transductor de presión que convierte ondas sonoras en señales analógicas. 
 
