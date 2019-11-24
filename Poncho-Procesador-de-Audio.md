@@ -16,7 +16,7 @@ El primer bloque utiliza un ADC 3 del LPC4337 para adquisición de la señal de 
 
 El segundo bloque utiliza los ADC 2 y 3 para adquirir independientemente las señales canal derecho y canal izquierdo a través de 2 mezcladores que les suman un nivel de continua a cada una y realiza la generación de audio estéreo mediante un DAC PCM5100 con un pin de Mute para poder controlar el encendido y apagado de la salida mediante un pin del lpc4337.
 
-En los dos bloques la etapa mezcladora posee un control de volumen para ajustar el nivel de la señal de entrada. Para proteger al microcontrolador se utilizan los jumpers J8, J5 y J4 para poder descaoplar ambas partes del circuito durante la puesta en marcha de la placa.
+En los dos bloques la etapa mezcladora posee un control de volumen para ajustar el nivel de la señal de entrada. Para proteger al microcontrolador se utilizan los jumpers J8, J5 y J4 para poder desacoplar ambas partes del circuito durante la puesta en marcha de la placa.
 
 El poncho posee 3 leds de propósito general para generar indicaciones al operador del equipo.
 
