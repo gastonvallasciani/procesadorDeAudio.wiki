@@ -14,6 +14,4 @@ El compresor tiene los siguientes parámetros configurables:
 * Tiempo de ataque: es el tiempo que tarda en comprimir hasta el máximo valor de salida fijado por la relación de compresión luego del gatillado.
 * Tiempo de relajación: es el tiempo de vuelta al estado de reposo del compresor luego de finalizado el tiempo de ataque.
 	
-
-Los distintos parámetros temporales permiten incorporar los cambios graduales de la ganancia. ésto se logra a través de una envolvente que tarda un determinado tiempo en actuar hasta lograr la compresión fijada por la relación de compresión.
-En la figura \ref{fig:compresorTimes} se observa como el procesador opera de manera gradual hasta lograr el control cuando se ingresa una señal continua con una amplitud mayor al umbral. Igualmente sucede al retirar la compresión, se produce una descompresión suave y controlada. \cite{comp}
+Los distintos parámetros temporales permiten incorporar los cambios graduales de la ganancia. Ésto se logra a través de una envolvente que tarda un determinado tiempo en actuar hasta lograr la compresión fijada por la relación de compresión.
