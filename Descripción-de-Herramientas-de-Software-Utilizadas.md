@@ -12,6 +12,6 @@ MATLAB es una herramienta de software matemático que ofrece un entorno de desar
 Esta herramienta fue utilizada a lo largo del desarrollo del trabajo para realizar tareas de alto nivel. Con MATLAB, se caracterizaron  y  se  diseñaron  los  filtros  FIR  implementados  mediante  firmware.  A su vez, MATLAB fue utilizado para implementar tonos puros y para realizar el análisis de los resultados de los tests realizados sobre los módulos desarrollados. 
 
 ## **KiCad**
-KiCad es un paquete de software libre que se utiliza para la automatización de diseño electrónico. Permite el diseño de esquemáticos para circuitos electrónicos y facilita su conversión a PCB (\textit{Printed Circuit Board}, Placa de Circuito Impreso).
+KiCad es un paquete de software libre que se utiliza para la automatización de diseño electrónico. Permite el diseño de esquemáticos para circuitos electrónicos y facilita su conversión a PCB (_Printed Circuit Board_, Placa de Circuito Impreso).
 
 Esta herramienta fue utilizada en el trabajo para llevar a cabo el diseño y la implementación del esquemático, el PCB y la documentación de fabricación del hardware desarrollado.
