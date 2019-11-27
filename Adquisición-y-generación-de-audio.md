@@ -16,7 +16,7 @@ Otro problema inherente al sistema de digitalización se produce cuando la ampli
 ## **Hardware Proxy Patterns**
 Un patrón, en ingeniería de software, es una solución general reutilizable que es aplicable a un problema que ocurre comúnmente durante la etapa de diseño del software. Un patrón no se puede transformar directamente en código, sino que es una descripción o plantilla sobre cómo se puede resolver un problema, el cual puede aplicarse en diferentes situaciones. Los patrones son una formalización de buenas prácticas de diseño de software.
 Los patrones permiten abstraer la implementación de software, lo que permite generar código reutilizable. Si bien son técnicas de programación aplicadas a software existen clases de patrones para sistemas
-embebidos. \cite{patterns}
+embebidos.
 
 En este trabajo se implementó un patrón de diseño de hardware. La función de este patrón es crear un elemento de software responsable de acceder a un elemento de hardware y encapsular la implementación de códigos y datos del mismo.
 El patrón utiliza una clase para encapsular todos los accesos al dispositivo de hardware, independientemente de su interfaz física. El patrón publica servicios que permiten escribir y leer valores desde y hacia el equipo, así como inicializar, configurar y cerrar el mismo. Además, el patrón provee una interfaz independiente
